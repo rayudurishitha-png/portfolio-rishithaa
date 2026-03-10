@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animal Kingdom Explorer</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+background:#0f172a;
+color:#fff;
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 40px;
+background:#020617;
+position:sticky;
+top:0;
+z-index:1000;
+border-bottom:1px solid #1e293b;
+}
+
+nav h1{
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:#e2e8f0;
+transition:.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+/* HERO */
+.hero{
+height:80vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(-45deg,#020617,#0f172a,#1e293b,#020617);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+padding:20px;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+.hero h2{font-size:3rem;margin-bottom:10px;}
+.hero p{color:#cbd5f5;max-width:600px;}
+
+/* SECTION */
+section{padding:70px 40px;}
+.section-title{font-size:2.2rem;margin-bottom:30px;color:#38bdf8;}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:20px;
+}
+
+.card{
+background:#020617;
+border-radius:15px;
+overflow:hidden;
+border:1px solid #1e293b;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+border-color:#38bdf8;
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card-content{
+padding:15px;
+}
+
+.card h3{margin-bottom:8px;}
+.card p{font-size:14px;color:#cbd5f5;}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:25px;
+background:#020617;
+border-top:1px solid #1e293b;
+color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>Animal Kingdom</h1>
+<ul>
+<li><a href="#wild">Wild</a></li>
+<li><a href="#birds">Birds</a></li>
+<li><a href="#water">Water</a></li>
+<li><a href="#reptiles">Reptiles</a></li>
+<a href="home.html">Home</a>
+<a href="about.html">About</a>
+<a href="animals.html">Animals</a>
+<a href="Registration.html">Register</a>
+<a href="contact.html">Contact</a>
+<a href="feedback.html">Feedback</a>
+</ul>
+</nav>
+
+<div class="hero">
+<h2>Explore The Animal World</h2>
+<p>Discover amazing animals from land, air, and sea.</p>
+</div>
+
+<!-- WILD ANIMALS -->
+<section id="wild">
+<h2 class="section-title">Wild Animals</h2>
+<div class="grid">
+
+<div class="card"><img src="lion.jpg"><div class="card-content"><h3>Lion</h3><p>King of the jungle.</p></div></div>
+<div class="card"><img src="tiger.jpg"><div class="card-content"><h3>Tiger</h3><p>Powerful striped predator.</p></div></div>
+<div class="card"><img src="elephant.jpg"><div class="card-content"><h3>Elephant</h3><p>Largest land animal.</p></div></div>
+<div class="card"><img src="leopard.jpg"><div class="card-content"><h3>Leopard</h3><p>Stealthy hunter.</p></div></div>
+<div class="card"><img src="cheetah.jpg"><div class="card-content"><h3>Cheetah</h3><p>Fastest land animal.</p></div></div>
+<div class="card"><img src="wolf.jpg"><div class="card-content"><h3>Wolf</h3><p>Lives in packs.</p></div></div>
+<div class="card"><img src="hyena.jpg"><div class="card-content"><h3>Hyena</h3><p>Strong scavenger.</p></div></div>
+<div class="card"><img src="bear.jpg"><div class="card-content"><h3>Bear</h3><p>Large omnivore.</p></div></div>
+<div class="card"><img src="fox.jpg"><div class="card-content"><h3>Fox</h3><p>Smart hunter.</p></div></div>
+<div class="card"><img src="gorilla.jpg"><div class="card-content"><h3>Gorilla</h3><p>Largest primate.</p></div></div>
+
+</div>
+</section>
+<!-- BIRDS -->
+<section id="birds">
+<h2 class="section-title">Birds</h2>
+<div class="grid">
+
+<div class="card"><img src="eagle.jpg"><div class="card-content"><h3>Eagle</h3></div></div>
+<div class="card"><img src="parrot.jpg"><div class="card-content"><h3>Parrot</h3></div></div>
+<div class="card"><img src="peacock.jpg"><div class="card-content"><h3>Peacock</h3></div></div>
+<div class="card"><img src="owl.jpg"><div class="card-content"><h3>Owl</h3></div></div>
+<div class="card"><img src="sparrow.jpg"><div class="card-content"><h3>Sparrow</h3></div></div>
+<div class="card"><img src="flamingo.jpg"><div class="card-content"><h3>Flamingo</h3></div></div>
+<div class="card"><img src="penguin.jpg"><div class="card-content"><h3>Penguin</h3></div></div>
+<div class="card"><img src="hawk.jpg"><div class="card-content"><h3>Hawk</h3></div></div>
+<div class="card"><img src="kingfisher.jpg"><div class="card-content"><h3>Kingfisher</h3></div></div>
+<div class="card"><img src="swan.jpg"><div class="card-content"><h3>Swan</h3></div></div>
+
+</div>
+</section>
+
+<!-- WATER ANIMALS -->
+<section id="water">
+<h2 class="section-title">Water Animals</h2>
+<div class="grid">
+
+<div class="card"><img src="shark.jpg"><div class="card-content"><h3>Shark</h3></div></div>
+<div class="card"><img src="dolphin.jpg"><div class="card-content"><h3>Dolphin</h3></div></div>
+<div class="card"><img src="whale.jpg"><div class="card-content"><h3>Whale</h3></div></div>
+<div class="card"><img src="octopus.jpg"><div class="card-content"><h3>Octopus</h3></div></div>
+<div class="card"><img src="jellyfish.jpg"><div class="card-content"><h3>Jellyfish</h3></div></div>
+<div class="card"><img src="crab.jpg"><div class="card-content"><h3>Crab</h3></div></div>
+<div class="card"><img src="seal.jpg"><div class="card-content"><h3>Seal</h3></div></div>
+<div class="card"><img src="starfish.jpg"><div class="card-content"><h3>Starfish</h3></div></div>
+<div class="card"><img src="seahorse.jpg"><div class="card-content"><h3>Seahorse</h3></div></div>
+<div class="card"><img src="lobster.jpg"><div class="card-content"><h3>Lobster</h3></div></div>
+
+</div>
+</section>
+
+<!-- REPTILES -->
+<section id="reptiles">
+<h2 class="section-title">Reptiles</h2>
+<div class="grid">
+
+<div class="card"><img src="snake.jpg"><div class="card-content"><h3>Snake</h3></div></div>
+<div class="card"><img src="crocodile.jpg"><div class="card-content"><h3>Crocodile</h3></div></div>
+<div class="card"><img src="alligator.jpg"><div class="card-content"><h3>Alligator</h3></div></div>
+<div class="card"><img src="lizard.jpg"><div class="card-content"><h3>Lizard</h3></div></div>
+<div class="card"><img src="chamleon.jpg"><div class="card-content"><h3>Chameleon</h3></div></div>
+<div class="card"><img src="komododragon.jpg"><div class="card-content"><h3>Komodo Dragon</h3></div></div>
+<div class="card"><img src="iguana.jpg"><div class="card-content"><h3>Iguana</h3></div></div>
+<div class="card"><img src="tortoise.jpg"><div class="card-content"><h3>Tortoise</h3></div></div>
+<div class="card"><img src="gecko.jpg"><div class="card-content"><h3>Gecko</h3></div></div>
+<div class="card"><img src="monitorlizard.jpg"><div class="card-content"><h3>Monitor Lizard</h3></div></div>
+
+</div>
+</section>
+
+<footer>
+© 2026 Animal Kingdom Explorer
+</footer>
+
+</body>
+</html>

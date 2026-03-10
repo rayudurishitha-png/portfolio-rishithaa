@@ -1,0 +1,104 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Timeline</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;}
+body{
+color:white;
+background:linear-gradient(-45deg,#020617,#0f172a,#020617,#1e293b);
+background-size:400% 400%;
+animation:bg 15s infinite;
+}
+@keyframes bg{
+0%{background-position:0%}
+50%{background-position:100%}
+100%{background-position:0%}
+}
+
+header{background:rgba(0,0,0,.6);backdrop-filter:blur(10px);}
+nav{display:flex;justify-content:space-between;max-width:1100px;margin:auto;padding:15px;}
+.logo{color:#38bdf8;font-size:22px;font-weight:bold;}
+nav a{color:white;text-decoration:none;margin-left:25px;}
+
+.container{max-width:900px;margin:auto;padding:100px 20px;}
+h2{margin-bottom:30px;color:#38bdf8;text-align:center;}
+
+.timeline{border-left:3px solid #38bdf8;padding-left:25px;}
+.timeline div{
+margin-bottom:30px;
+position:relative;
+}
+.timeline div::before{
+content:"";
+position:absolute;
+left:-34px;
+top:5px;
+width:14px;height:14px;
+border-radius:50%;
+background:#38bdf8;
+animation:pulse 2s infinite;
+}
+.timeline h3{margin-bottom:5px;color:#38bdf8;}
+.timeline p{line-height:1.6;color:#e2e8f0;}
+
+@keyframes pulse{
+0%{box-shadow:0 0 0 0 rgba(56,189,248,.7);}
+70%{box-shadow:0 0 0 12px rgba(56,189,248,0);}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">Rishitha</div>
+<div>
+<a href="indexx.html">Home</a>
+<a href="about.html">About</a>
+<a href="skills.html">Skills</a>
+<a href="projects.html">Projects</a>
+<a href="timeline.html">Timeline</a>
+<a href="contact.html">Contact</a>
+</div>
+</nav>
+</header>
+
+<section class="container">
+<h2>Experience</h2>
+<div class="timeline">
+
+<div>
+<h3>Frontend Intern — 2025</h3>
+<p>Worked on responsive layouts, optimized UI components, and implemented animations for client projects using HTML, CSS, and JavaScript.</p>
+</div>
+
+<div>
+<h3>Research Assistant — 2024</h3>
+<p>Assisted in academic research on data visualization techniques, prepared reports, and contributed to prototype dashboards.</p>
+</div>
+
+<div>
+<h3>Web Development Bootcamp — 2023</h3>
+<p>Completed intensive training in full-stack development, gaining hands-on experience with Bootstrap, APIs, and interactive web applications.</p>
+</div>
+
+<div>
+<h3>Hackathon Participant — 2022</h3>
+<p>Collaborated with a team to build a mini web game within 24 hours, focusing on creativity, teamwork, and problem-solving under pressure.</p>
+</div>
+
+<div>
+<h3>High School Project Showcase — 2021</h3>
+<p>Presented a portfolio website as part of a school exhibition, demonstrating early interest in design and coding fundamentals.</p>
+</div>
+
+</div>
+</section>
+
+</body>
+</html>
+

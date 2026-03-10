@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <title>Application Form</title>
+    <link rel="stylesheet" href="pass.css">
+</head>
+<body>
+    <form>
+        <h2>Passport Application Form</h2>
+        <fieldset>
+            <legend>Personal Details</legend>
+            <label>Full Name</label>
+            <input type="text" required placeholder="Enter Full Name">
+           <label>Date of Birth</label>
+           <input type="Date" ><br>
+           <label>Gender</label><br>
+           <input type="radio" name="gender">Male
+           <input type="radio" name="gender">Female
+           <input type="radio" name="gender">Other<br>
+           <br><label>Marital Status</label>
+           <select required>
+            <option name="">select</option>
+            <option>Married</option>
+            <option>Single</option>
+           </select>
+        </fieldset>
+        <fieldset>
+            <legend>Contact Details</legend>
+            <label>Email</label>
+            <input type="email" required placeholder="Enter Email"><br>
+            <label>Mobile Number</label>
+            <input type="Tel" Pattern="[0-9][10]" required placeholder="Enter Mobile Number"><br>
+            <br><label>Address</label>
+            <textarea row="5"></textarea>
+        </fieldset>
+        <fieldset>
+            <label>Type of Application</label><br>
+            <input type="radio" name="Type">New Passport
+            <input type="radio" name="Type">Reissue<br>
+            <br>
+            <label>Passport Booklet Type</label><br>
+            <input type="radio" name="Type">36 Pages
+            <input type="radio" name="Type">60 Pages<br>
+            <br>
+            <label>Uploaded Proof</label><br>
+            <input type="file">
+        </fieldset>
+        <fieldset>
+            <legend>Declaration</legend>
+            <input type="radio" name="Type">I hereby declare that the information give is true.
+        </fieldset>
+    </form>
+</body>
+</html>

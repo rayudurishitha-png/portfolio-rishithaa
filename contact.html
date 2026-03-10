@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact - Rishitha Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Poppins, sans-serif;
+      background: linear-gradient(-45deg,#020617,#0f172a,#020617,#1e293b);
+      background-size: 400% 400%;
+      animation: bg 15s ease infinite;
+      color: #fff;
+    }
+    @keyframes bg {
+      0% {background-position:0%}
+      50% {background-position:100%}
+      100% {background-position:0%}
+    }
+    .container {
+      max-width: 700px;
+      margin: 80px auto;
+      padding: 30px;
+      background: rgba(255,255,255,.05);
+      border-radius: 16px;
+      backdrop-filter: blur(20px);
+      box-shadow: 0 0 25px #38bdf8;
+    }
+    h2 {
+      text-align: center;
+      color: #38bdf8;
+      margin-bottom: 20px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    input, textarea {
+      margin: 10px 0;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+      font-size: 16px;
+    }
+    textarea {
+      resize: none;
+      height: 120px;
+    }
+    .btn {
+      background: #38bdf8;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #0ea5e9;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Contact Me</h2>
+    <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <input class="btn" type="submit" value="Send Message">
+    </form>
+  </div>
+</body>
+</html>
+

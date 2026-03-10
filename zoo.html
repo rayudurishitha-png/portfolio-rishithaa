@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAN vs WILD The Zoo</title>
+  <style>
+    /* General Styles */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: brown;
+      color:black;
+    }
+
+    header {
+      background: linear-gradient(90deg, #4CAF50, #7d2e44);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      animation: fadeIn 2s ease infinite;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+      letter-spacing: 2px;
+       background:linear-gradient(45deg, green,yellow,grey)
+    }
+
+    nav {
+      background-color: #388E3C;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #FFD700;
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+      animation: fadeIn 2s ease;
+    }
+
+    section h2 {
+      color:white;
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+
+    .animals {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background: orange;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      width: 250px;
+      transition: transform 0.5s ease, box-shadow 0.5s ease;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px 10px 0 0;
+    }
+
+    .card h3 {
+      margin: 15px 0;
+      color: #388E3C;
+    }
+
+    .card p {
+      padding: 0 15px 20px;
+      font-size: 14px;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    }
+
+    footer {
+      background-color: #2E7D32;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      animation: fadeInUp 2s ease;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    @keyframes fadeInDown {
+      from {opacity: 0; transform: translateY(-50px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(50px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes zoomIn {
+      from {transform: scale(0.8); opacity: 0;}
+      to {transform: scale(1); opacity: 1;}
+    }
+
+    @keyframes slideIn {
+      from {transform: translateX(-100%); opacity: 0;}
+      to {transform: translateX(0); opacity: 1;}
+    }
+
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+      40% {transform: translateY(-20px);}
+      60% {transform: translateY(-10px);}
+    }
+
+    /* Assign animations to specific cards */
+    .lion { animation: zoomIn 1.5s ease; }
+    .bear { animation: slideIn 1.5s ease; }
+    .elephant { animation: bounce 2s ease; }
+    .giraffe { animation: slideIn 1.5s ease; }
+    .zebra { animation: bounce 2s ease; }
+    .tiger { animation: zoomIn 1.5s ease; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to MAN vs WILD Wildlife Zoo</h1>
+    <p>Explore the wonders of nature and meet amazing animals!Step into a world of wonder and discovery as you explore the diverse habitats of animals from across the globe. From the mighty roar of the lion to the gentle grace of the giraffe, our zoo is home to creatures both familiar and rare.
+At Wildlife Zoo, we believe in more than just showcasing animals—we are dedicated to conservation, education, and creating unforgettable experiences. Every visit supports our mission to protect endangered species and inspire future generations to care for the planet.
+</p>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#animals">Animals</a>
+    <a href="#visit">Visit Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <section id="about">
+    <h2>About Our Zoo</h2>
+    <p>Wildlife Zoo is home to hundreds of species from around the world. 
+       Our mission is to protect wildlife and educate visitors about the importance of conservation.t Wildlife Zoo, we bring the beauty and diversity of nature closer to you. Home to hundreds of species from across the globe, our zoo is more than just a place to see animals—it’s a sanctuary dedicated to conservation, education, and discovery. From the roar of the lion to the gentle stride of the giraffe, every exhibit is designed to inspire awe and respect for wildlife. We strive to create unforgettable experiences for visitors of all ages while promoting awareness about protecting endangered species and preserving our planet’s natural treasures.
+</p>
+  </section>
+  <section id="animals">
+    <h2>Meet Our <strong>exclusive</strong> Animals</h2>
+    <div class="animals">
+      <div class="card lion">
+        <img src="Lionn.jpg" alt="Lion">
+        <h3>Lion</h3>
+        <p>The king of the jungle, known for its majestic mane and powerful roar.</p>
+      </div>
+      <div class="card bear">
+        <img src="https://placebear.com/400/250" alt="Bear">
+        <h3>Bear</h3>
+        <p>Strong and intelligent, bears are fascinating creatures of the wild.</p>
+      </div>
+      <div class="card elephant">
+        <img src="elephant.jpg" alt="Elephant">
+        <h3>Elephant</h3>
+        <p>Gentle giants with incredible memory and social bonds.</p>
+      </div>
+      <div class="card giraffe">
+        <img src="giraffee.jpg" alt="Giraffe">
+        <h3>Giraffe</h3>
+        <p>Tall and graceful, giraffes are known for their long necks and spotted coats.</p>
+      </div>
+      <div class="card zebra">
+        <img src="zebra.jpg" alt="Zebra">
+        <h3>Zebra</h3>
+        <p>With striking black and white stripes, zebras are truly unique in the animal kingdom.</p>
+      </div>
+      <div class="card tiger">
+        <img src="tiger.jpg" alt="Tiger">
+        <h3>Tiger</h3>
+        <p>Powerful predators with beautiful striped coats, tigers are symbols of strength.</p>
+      </div>
+    </div>
+  </section>
+  <section id="visit">
+    <h2>Plan Your Visit</h2>
+    <p>We are open every day from 9 AM to 6 PM. Come with your family and friends to enjoy a day full of adventure and learning.</p>
+    <button class="btn">Register Now</button>
+  </section><hr>
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@wildlifezoo.com</p>
+    <p>Phone: +91-9876543210</p>
+    <p>Location: Moinabad, Telangana, India</p>
+  </section>
+  <footer>
+    <p>&copy; 2026 Wildlife Zoo. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

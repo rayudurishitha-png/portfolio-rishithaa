@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feedback | Animal Kingdom</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+background:#0f172a;
+color:#fff;
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 40px;
+background:#020617;
+border-bottom:1px solid #1e293b;
+}
+
+nav h1{color:#38bdf8;}
+nav a{
+color:#e2e8f0;
+text-decoration:none;
+margin-left:20px;
+}
+nav a:hover{color:#38bdf8;}
+
+/* CONTAINER */
+.container{
+max-width:600px;
+margin:60px auto;
+background:#020617;
+padding:30px;
+border-radius:15px;
+border:1px solid #1e293b;
+}
+
+h2{
+text-align:center;
+margin-bottom:20px;
+color:#38bdf8;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input, textarea, select{
+padding:12px;
+border-radius:8px;
+border:1px solid #1e293b;
+background:#0f172a;
+color:#fff;
+}
+
+textarea{
+height:120px;
+resize:none;
+}
+
+button{
+padding:12px;
+border:none;
+border-radius:8px;
+background:#38bdf8;
+color:#000;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+background:#0ea5e9;
+}
+
+/* FEEDBACK LIST */
+.feedbacks{
+margin-top:40px;
+}
+
+.feedback{
+background:#0f172a;
+padding:12px;
+margin-bottom:10px;
+border-radius:8px;
+border:1px solid #1e293b;
+}
+
+footer{
+text-align:center;
+padding:20px;
+margin-top:40px;
+background:#020617;
+border-top:1px solid #1e293b;
+color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>Animal Kingdom</h1>
+<div>
+<a href="home.html">Home</a>
+<a href="about.html">About</a>
+<a href="animals.html">Animals</a>
+<a href="Registration.html">Register</a>
+<a href="contact.html">Contact</a>
+<a href="feedback.html">Feedback</a>
+</div>
+</nav>
+
+<div class="container">
+
+<h2>Visitor Feedback</h2>
+
+<form id="feedbackForm">
+<input type="text" id="name" placeholder="Your Name" required>
+
+<select id="rating" required>
+<option value="">Rate Your Experience</option>
+<option>⭐⭐⭐⭐⭐ Excellent</option>
+<option>⭐⭐⭐⭐ Good</option>
+<option>⭐⭐⭐ Average</option>
+<option>⭐⭐ Poor</option>
+<option>⭐ Very Bad</option>
+</select>
+
+<textarea id="message" placeholder="Write your feedback..." required></textarea>
+
+<button type="submit">Submit Feedback</button>
+</form>
+
+<div class="feedbacks">
+<h2>Visitor Feedback</h2>
+<div id="list"></div>
+</div>
+
+</div>
+
+<footer>
+© 2026 Animal Kingdom Explorer
+</footer>
+
+<script>
+const form = document.getElementById("feedbackForm");
+const list = document.getElementById("list");
+
+function showFeedback(){
+list.innerHTML="";
+const data = JSON.parse(localStorage.getItem("zooFeedback")) || [];
+data.forEach(f=>{
+const div=document.createElement("div");
+div.classList.add("feedback");
+div.innerHTML=`
+<strong>Name:</strong> ${f.name}<br>
+<strong>Rating:</strong> ${f.rating}<br>
+<strong>Message:</strong> ${f.message}
+`;
+list.appendChild(div);
+});
+}
+
+form.addEventListener("submit", e=>{
+e.preventDefault();
+
+const feedback={
+name: name.value,
+rating: rating.value,
+message: message.value
+};
+
+const data = JSON.parse(localStorage.getItem("zooFeedback")) || [];
+data.push(feedback);
+localStorage.setItem("zooFeedback", JSON.stringify(data));
+
+form.reset();
+showFeedback();
+alert("Thank you for your feedback!");
+});
+
+showFeedback();
+</script>
+
+</body>
+</html>

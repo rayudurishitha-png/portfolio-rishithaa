@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+     let greet=function(name,callback){
+        console.log(name);
+        callback();
+     }
+     let sayHi=()=>
+     {
+        console.log("hi!");
+
+     }
+     greet("Rishtha",sayHi);
+     let sayBye=()=>
+     {
+        console.log("bye");
+     }
+     greet("Rishitha", sayBye);
+
+     let sayHowareyou=()=>
+     {
+        console.log("Howareyou");
+     }
+     greet("Rishitha", sayHowareyou);
+    </script>
+</body>
+</html>
